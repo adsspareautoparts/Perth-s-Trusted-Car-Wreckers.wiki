@@ -13,3 +13,5 @@ A: Proof of ownership and valid ID is usually enough.
 A: We cover all Perth suburbs and surrounding areas.  
 
 👉 Start now: [Get a Free Quote](https://sparecarremoval.com.au/).
+
+https://github.com/adsspareautoparts/Perth-s-Trusted-Car-Wreckers/wiki/Cash-For-Cars-Perth-%7C-Free-Vehicle-Removal-Services
